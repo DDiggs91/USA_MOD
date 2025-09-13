@@ -1,0 +1,22 @@
+1000 = {
+    name = "Testman"
+    dynasty = 1
+    culture = "english"
+    religion = "catholic"
+
+    867.1.1 = {
+        birth = yes
+        add_spouse = 1001
+    }
+}
+
+1001 = {
+    name = "Testwoman"
+    dynasty = 1
+    culture = "english"
+    religion = "catholic"
+
+    867.1.1 = {
+        birth = yes
+    }
+}

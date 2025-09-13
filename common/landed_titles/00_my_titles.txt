@@ -1,0 +1,8 @@
+d_test = {
+    color = { 255 0 0 }   # Same as province 1
+    capital = 1
+
+    c_test = {
+        b_test = { }
+    }
+}
